@@ -1,6 +1,6 @@
 cask "retromulator" do
-  version "2.4"
-  sha256 "b6f49c09e5297270fe01aa3d255bc4e683c9a481e2af7c3dc6539b5559dd0fea"
+  version "2.5"
+  sha256 "8566322bce6d58893bf0922e07d4e837ac957736ecfdf357bb2c618106ae0eaa"
 
   url "https://download.discodsp.com/Retromulator%20#{version}.pkg"
   name "Retromulator"
