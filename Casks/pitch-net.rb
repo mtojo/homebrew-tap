@@ -1,6 +1,6 @@
 cask "pitch-net" do
-  version "1.0.1"
-  sha256 "b105a600510122b2f460cc23b8b8da091fa9913159f6debf04e0aab1c28702a2"
+  version "1.0.2"
+  sha256 "8654e1af99c41a1c09f7690a30639c554a31d90ce1133a864cd754dc7142abd6"
 
   url "https://github.com/SessionLoops/PitchNet/releases/download/v#{version}/PitchNet_Installer.pkg"
   name "PitchNet"
