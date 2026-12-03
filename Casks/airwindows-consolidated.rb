@@ -1,6 +1,6 @@
 cask "airwindows-consolidated" do
-  version "2026-11-28-317df39"
-  sha256 "5b8ac7bc3e5508f5705ec243e3e50549a0dfbcf4f046ffe60d765f604c52ab8e"
+  version "2026-12-02-51e04a4"
+  sha256 "621e564ff4650af83dba9fba36f5f9af91a5dd0c07caee7bd2d1358456441719"
 
   url "https://github.com/baconpaul/airwin2rack/releases/download/DAWPlugin/airwindows-consolidated-macOS-#{version}.dmg"
   name "Airwindows Consolidated DAW Plugin"
