@@ -1,6 +1,6 @@
 cask "harmony-pro" do
-  version "1.0.0"
-  sha256 "a82f0f3ec0d7d54c5bfea8b9764b822484312db04fbf2ceea4a6dcf9db9d44c6"
+  version "2.0.0"
+  sha256 "9892d8e6067660884a70af34211dc93de21165dc9f7d855c240c26a40698363d"
 
   url "https://downloads.harmonylabaudio.com/Harmony-Pro-#{version}-macOS.pkg"
   name "Harmony Pro"
