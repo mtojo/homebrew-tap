@@ -1,6 +1,6 @@
 cask "font-firple" do
-  version "6.400"
-  sha256 "2723183407cc5aa17f9cf4f99968cf72313cabc9137ac45e5133c1640efee4da"
+  version "6.500"
+  sha256 "cf54226408455938f477a7c4c35f66b564531ad00bc2021d9e3036deebc6b937"
 
   url "https://github.com/negset/Firple/releases/download/#{version}/Firple.zip"
   name "Firple"
