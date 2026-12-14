@@ -1,9 +1,9 @@
 cask "convertwithmoss" do
   arch intel: "-intel"
 
-  version "21.0.0"
-  sha256 arm:   "739c16bed25a28a3a3c17b1727a3e6e484a864086341cafdf7e3b9cfc1d8f8c9",
-         intel: "92518ae70a8cc16fcbfe13e8b05205080debbabccf8244b8782a738bfa64d6c0"
+  version "22.1.0"
+  sha256 arm:   "d8dfe7c9812a60e4b08d0984fd9a495e513e383f3079095478a457aaa2161789",
+         intel: "031322beec6a87df7e51dd6c6fadbdb81d40681493b53393b8bac3407ad9b6bf"
 
   depends_on :macos
 
