@@ -1,6 +1,6 @@
 cask "waveprompt" do
-  version "1.3"
-  sha256 "c83536cdfaf696b0d245cf075447a48a0385d1bcc762ffcc071a9dc73aabd39f"
+  version "1.4"
+  sha256 "86ad44a4a3f2cb3676a159838b2311446fa575d6d4960cbc142a695989cd3e48"
 
   depends_on :macos
 
