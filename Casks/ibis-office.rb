@@ -1,6 +1,6 @@
 cask "ibis-office" do
-  version "0.8.12"
-  sha256 "cc27755cf6417f36166884beb1ea9118b11ee0b5dd3c7b6f3fa485763a9f1d49"
+  version "0.8.13"
+  sha256 "5544890338ea667cccb545543cca1879df66d973b8fa431dbdcdd23b34757b75"
 
   url "https://github.com/ibisjp/ibis-office/releases/download/v#{version}/ibisOffice-#{version}-macOS.zip"
   name "ibisOffice"
