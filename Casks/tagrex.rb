@@ -1,6 +1,6 @@
 cask "tagrex" do
-  version "1.18.0"
-  sha256 "29e8f9a53c0118adb0169f26f07dd956a452d72af5e774ecdb99dc1a7eb9ed3f"
+  version "1.18.1"
+  sha256 "432cf2e23647d1b69ca5efb390b9625aefb15887ace5329a882dd4a6964aefda"
 
   url "https://github.com/tagrex/tagrex/releases/download/v#{version}/TagRex_#{version}_universal.dmg"
   name "TagRex"
