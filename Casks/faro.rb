@@ -1,6 +1,6 @@
 cask "faro" do
-  version "1.4.30"
-  sha256 "1f65d2bf95dd198c3f7c3fb9c59df4690ae2b10de6c2265bc6b2ba362f3e0169"
+  version "1.4.33"
+  sha256 "10ef5d1a852fda1894dc841d1b5161554cc48b540b06d74f06045faf9a78830d"
 
   url "https://github.com/jhd3197/Faro/releases/download/v#{version}/Faro_#{version}_universal.dmg"
   name "Faro"
