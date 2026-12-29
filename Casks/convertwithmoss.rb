@@ -1,9 +1,9 @@
 cask "convertwithmoss" do
   arch intel: "-intel"
 
-  version "22.1.0"
-  sha256 arm:   "d8dfe7c9812a60e4b08d0984fd9a495e513e383f3079095478a457aaa2161789",
-         intel: "031322beec6a87df7e51dd6c6fadbdb81d40681493b53393b8bac3407ad9b6bf"
+  version "22.2.0"
+  sha256 arm:   "f7abf9a91a5c4a5b607ce084d114295eef07659217806213c06eab94252ab5ff",
+         intel: "124d1b2f788ad27f0a9f7f1906080fa6fc19c5fb0579c846d81ec3d0aab21fbb"
 
   url "https://www.mossgrabers.de/Software/ConvertWithMoss/ConvertWithMoss-Installers-macos-15#{arch}/ConvertWithMoss-#{version}.dmg"
   name "ConvertWithMoss"
